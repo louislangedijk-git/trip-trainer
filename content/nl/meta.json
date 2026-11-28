@@ -1,0 +1,42 @@
+{
+  "code": "nl",
+  "name": "Nederlands",
+  "english": "Dutch",
+  "defaultVariant": "nl-NL",
+  "variants": [
+    { "id": "nl-NL", "label": "Netherlands", "note": "Default. Content is written for the Netherlands." },
+    { "id": "nl-BE", "label": "Belgium (Flemish)", "note": "Prefers a Flemish voice. Phrases stay Netherlands-style; Flemish uses 'u' more and says 'dag' and 'merci' a lot." }
+  ],
+  "sample": "Goedemorgen! Een koffie, graag.",
+  "targets": { "chunk": 150, "listen": 100, "word": 500, "total": 750, "sprint": 200 },
+  "sprintWeeks": [1, 2, 3, 4, 5],
+  "politeness": "In the Netherlands 'je' is normal with most people, including many shop and café staff. Use 'u' with older people, at hotel desks, with officials, or when unsure. Nobody minds if you switch.",
+  "scenarios": {
+    "greet": "Greetings & politeness",
+    "basics": "Getting by",
+    "cafe": "Café & restaurant",
+    "shop": "Shops & paying",
+    "transport": "Transport & directions",
+    "hotel": "Hotel",
+    "talk": "Small talk",
+    "problem": "Problems & help",
+    "health": "Pharmacy & health",
+    "time": "Time & plans",
+    "numbers": "Numbers",
+    "sounds": "Sounds"
+  },
+  "weeks": [
+    { "w": 1, "title": "Sounds, greetings, politeness, numbers 1–20, core frames", "file": "week01.json" },
+    { "w": 2, "title": "Cafés & restaurants · be, have, want, can", "file": null },
+    { "w": 3, "title": "Shops, prices, paying · numbers to 1000", "file": null },
+    { "w": 4, "title": "Transport & directions · consolidation", "file": null },
+    { "w": 5, "title": "Hotels & problems · modal verbs", "file": null },
+    { "w": 6, "title": "Small talk: me, work, where I’m from · question words", "file": null },
+    { "w": 7, "title": "Past tense: “yesterday we…”", "file": null },
+    { "w": 8, "title": "Consolidation + mock trip day", "file": null },
+    { "w": 9, "title": "Plans, time, days · “going to”", "file": null },
+    { "w": 10, "title": "Pharmacy, complaints, polite problem-solving", "file": null },
+    { "w": 11, "title": "Native-speed listening, fillers, understanding replies", "file": null },
+    { "w": 12, "title": "Full trip simulation + gap closing", "file": null }
+  ]
+}

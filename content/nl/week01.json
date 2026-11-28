@@ -1,0 +1,3621 @@
+{
+ "week": 1,
+ "title": "Sounds, greetings, politeness, numbers 1–20, core frames",
+ "items": [
+  {
+   "id": "nl1-snd-g",
+   "kind": "sound",
+   "srs": false,
+   "sprint": true,
+   "target": "g / ch",
+   "en": "The throaty Dutch g",
+   "phon": "Both g and ch sound like the 'ch' in Scottish 'loch', rasped at the back of the throat. Never like English 'g' in 'go'.",
+   "examples": [
+    "goed",
+    "graag",
+    "dag",
+    "acht",
+    "Utrecht"
+   ],
+   "tags": [
+    "sounds"
+   ],
+   "note": "German speakers: it's the 'ach' sound, used for g too."
+  },
+  {
+   "id": "nl1-snd-ui",
+   "kind": "sound",
+   "srs": false,
+   "sprint": true,
+   "target": "ui",
+   "en": "The 'ui' sound (huis = house)",
+   "phon": "Start an 'ow' and round your lips tightly. Not 'oo-ee'. Close to French 'œil'.",
+   "examples": [
+    "huis",
+    "uit",
+    "buiten",
+    "thuis"
+   ],
+   "tags": [
+    "sounds"
+   ]
+  },
+  {
+   "id": "nl1-snd-ij",
+   "kind": "sound",
+   "srs": false,
+   "sprint": true,
+   "target": "ij / ei",
+   "en": "Same sound, two spellings",
+   "phon": "Like 'ay' in 'day' but opening towards 'eye'. Dutch speakers call ij the 'long ij'.",
+   "examples": [
+    "wijn",
+    "mijn",
+    "klein",
+    "ijs",
+    "vijf"
+   ],
+   "tags": [
+    "sounds"
+   ]
+  },
+  {
+   "id": "nl1-snd-oe-uu",
+   "kind": "sound",
+   "srs": false,
+   "sprint": true,
+   "target": "oe · u / uu · eu",
+   "en": "Three vowels English doesn't have",
+   "phon": "oe = 'oo' as in 'food'. u/uu = German ü: say 'ee' with rounded lips. eu = German ö (schön).",
+   "examples": [
+    "goed",
+    "doei",
+    "nu",
+    "duur",
+    "leuk",
+    "deur"
+   ],
+   "tags": [
+    "sounds"
+   ],
+   "note": "Trap: Dutch 'oe' is NOT German ö. 'goed' sounds like 'khoot'."
+  },
+  {
+   "id": "nl1-snd-sch",
+   "kind": "sound",
+   "srs": false,
+   "sprint": true,
+   "target": "sch · w · v",
+   "en": "Consonant traps",
+   "phon": "sch = s + throaty ch (s-khip-hol). w = softer than English w, almost v. v at the start often sounds like f in the Netherlands (vijf ≈ 'fayf').",
+   "examples": [
+    "Schiphol",
+    "school",
+    "water",
+    "wat",
+    "vier",
+    "vijf"
+   ],
+   "tags": [
+    "sounds"
+   ],
+   "note": "Word-final -isch is just 'ees': praktisch = prak-tees."
+  },
+  {
+   "id": "nl1-note-en",
+   "kind": "note",
+   "srs": false,
+   "sprint": true,
+   "target": "Spoken -en → -e",
+   "en": "Fast speech drops the final n",
+   "tags": [
+    "sounds"
+   ],
+   "note": "In everyday speech the -n of -en is usually dropped: 'we gaan eten' sounds like 'we gaan ete', 'tien minuten' like 'tien minute'. Listen for it — don't expect the n."
+  },
+  {
+   "id": "nl1-note-uje",
+   "kind": "note",
+   "srs": false,
+   "sprint": true,
+   "target": "u or je?",
+   "en": "Formal vs informal 'you'",
+   "tags": [
+    "greet"
+   ],
+   "note": "Dutch has 'je/jij' (informal) and 'u' (formal). In the Netherlands 'je' is normal with most people your age, and many staff will use 'je' with you. Use 'u' with older people, at hotel desks, with officials, or when unsure. Switching is no big deal — follow what the other person uses."
+  },
+  {
+   "id": "nl1-goedemorgen",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Goedemorgen!",
+   "en": "Good morning!",
+   "phon": "KHOO-də-mor-khə",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Goedemorgen! Een koffie, graag.",
+    "en": "Good morning! A coffee, please."
+   },
+   "cognate": {
+    "de": "Guten Morgen",
+    "en": "good morning"
+   },
+   "freq": 888
+  },
+  {
+   "id": "nl1-goedemiddag",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Goedemiddag!",
+   "en": "Good afternoon!",
+   "phon": "KHOO-də-mid-dakh",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Goedemiddag, mag ik iets vragen?",
+    "en": "Good afternoon, can I ask something?"
+   },
+   "note": "Used from about 12:00 to 18:00 — shops and stations use it a lot.",
+   "freq": 3717
+  },
+  {
+   "id": "nl1-goedenavond",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Goedenavond!",
+   "en": "Good evening!",
+   "phon": "khoo-də-NAH-vont",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Goedenavond, een tafel voor twee?",
+    "en": "Good evening, a table for two?"
+   },
+   "cognate": {
+    "de": "Guten Abend"
+   },
+   "freq": 1469
+  },
+  {
+   "id": "nl1-hoi",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Hoi! / Hallo!",
+   "en": "Hi! / Hello!",
+   "phon": "hoy / HAH-loh",
+   "pos": "interjection",
+   "register": "informal",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Hoi! Hoe gaat het?",
+    "en": "Hi! How are you?"
+   },
+   "note": "Hoi is casual and very common; hallo is neutral and fine everywhere.",
+   "freq": 455
+  },
+  {
+   "id": "nl1-dag",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Dag!",
+   "en": "Hello! / Bye!",
+   "phon": "dakh",
+   "pos": "interjection",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Dag! Fijne avond.",
+    "en": "Bye! Have a nice evening."
+   },
+   "note": "Short 'dag' works for both hello and goodbye, e.g. walking into or out of a shop.",
+   "freq": 150
+  },
+  {
+   "id": "nl1-doei",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Doei!",
+   "en": "Bye!",
+   "phon": "DOO-ee",
+   "pos": "interjection",
+   "register": "informal",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Doei, tot morgen!",
+    "en": "Bye, see you tomorrow!"
+   },
+   "note": "Very common, cheerful. Also 'doeg' and 'doei doei'.",
+   "freq": 2400
+  },
+  {
+   "id": "nl1-totziens",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Tot ziens!",
+   "en": "Goodbye! (See you)",
+   "phon": "tot ZEENS",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Bedankt en tot ziens!",
+    "en": "Thanks and goodbye!"
+   },
+   "cognate": {
+    "de": "bis dann (sehen)"
+   },
+   "freq": 797
+  },
+  {
+   "id": "nl1-hoegaathet",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Hoe gaat het?",
+   "en": "How are you?",
+   "phon": "hoo KHAHT ət",
+   "pos": "phrase",
+   "register": "neutral",
+   "formal": "Hoe gaat het met u?",
+   "tags": [
+    "greet",
+    "talk"
+   ],
+   "ex": {
+    "t": "Hoi Sanne, hoe gaat het?",
+    "en": "Hi Sanne, how are you?"
+   },
+   "cognate": {
+    "de": "Wie geht's?"
+   },
+   "freq": 74
+  },
+  {
+   "id": "nl1-goedenmetjou",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Goed, dank je. En met jou?",
+   "en": "Good, thanks. And you?",
+   "phon": "khoot, DANK yə. en met YOW",
+   "pos": "phrase",
+   "register": "informal",
+   "formal": "Goed, dank u. En met u?",
+   "tags": [
+    "greet",
+    "talk"
+   ],
+   "ex": {
+    "t": "Hoe gaat het? — Goed, dank je. En met jou?",
+    "en": "How are you? — Good, thanks. And you?"
+   },
+   "freq": 165
+  },
+  {
+   "id": "nl1-prima",
+   "kind": "word",
+   "sprint": true,
+   "target": "Prima!",
+   "en": "Fine! / Great! / OK!",
+   "phon": "PREE-mah",
+   "pos": "adj",
+   "register": "neutral",
+   "tags": [
+    "greet",
+    "basics"
+   ],
+   "ex": {
+    "t": "Om acht uur? Prima!",
+    "en": "At eight? Fine!"
+   },
+   "note": "Hugely common reply meaning 'that's fine'. Also the answer to 'how are you?'.",
+   "freq": 370
+  },
+  {
+   "id": "nl1-dankjewel",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Dank je wel!",
+   "en": "Thank you!",
+   "phon": "DANK yə wel",
+   "pos": "phrase",
+   "register": "informal",
+   "formal": "Dank u wel!",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Dank je wel, fijne dag!",
+    "en": "Thank you, have a nice day!"
+   },
+   "cognate": {
+    "de": "Danke schön",
+    "en": "thank you well"
+   },
+   "freq": 165
+  },
+  {
+   "id": "nl1-bedankt",
+   "kind": "word",
+   "sprint": true,
+   "target": "Bedankt!",
+   "en": "Thanks!",
+   "phon": "bə-DANKT",
+   "pos": "interjection",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Oké, bedankt!",
+    "en": "OK, thanks!"
+   },
+   "note": "Works with anyone, no u/je choice needed.",
+   "freq": 171
+  },
+  {
+   "id": "nl1-alsjeblieft",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Alsjeblieft",
+   "en": "Please / Here you are",
+   "phon": "ALS-yə-bleeft (fast: 'AS-yə-bleef')",
+   "pos": "phrase",
+   "register": "informal",
+   "formal": "Alstublieft",
+   "tags": [
+    "greet",
+    "basics"
+   ],
+   "ex": {
+    "t": "Alstublieft, uw koffie.",
+    "en": "Here you are, your coffee."
+   },
+   "note": "Two jobs: 'please' AND 'here you are' when handing something over. You'll hear it every time you pay. In fast speech the l and t vanish: 'asjeblief', 'astublief'.",
+   "freq": 223
+  },
+  {
+   "id": "nl1-graag",
+   "kind": "word",
+   "sprint": true,
+   "target": "graag",
+   "en": "please / gladly (when asking for things)",
+   "phon": "khraakh — two throaty g's",
+   "pos": "adv",
+   "register": "neutral",
+   "tags": [
+    "greet",
+    "cafe"
+   ],
+   "ex": {
+    "t": "Een thee, graag.",
+    "en": "A tea, please."
+   },
+   "cognate": {
+    "de": "gern"
+   },
+   "note": "The easiest way to order: thing + 'graag'. Also 'Ja, graag!' = 'Yes, please!'.",
+   "freq": 214
+  },
+  {
+   "id": "nl1-graaggedaan",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Graag gedaan.",
+   "en": "You're welcome.",
+   "phon": "khraakh khə-DAHN",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Dank je! — Graag gedaan.",
+    "en": "Thanks! — You're welcome."
+   },
+   "cognate": {
+    "de": "gern geschehen"
+   },
+   "freq": 214
+  },
+  {
+   "id": "nl1-geenprobleem",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Geen probleem.",
+   "en": "No problem.",
+   "phon": "khayn pro-BLAYM",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "greet",
+    "basics"
+   ],
+   "ex": {
+    "t": "Sorry! — Geen probleem.",
+    "en": "Sorry! — No problem."
+   },
+   "cognate": {
+    "de": "kein Problem"
+   },
+   "freq": 302
+  },
+  {
+   "id": "nl1-sorry",
+   "kind": "word",
+   "sprint": true,
+   "target": "Sorry!",
+   "en": "Sorry! / Excuse me",
+   "phon": "SOR-ree",
+   "pos": "interjection",
+   "register": "neutral",
+   "tags": [
+    "greet",
+    "basics"
+   ],
+   "ex": {
+    "t": "Sorry, mag ik even langs?",
+    "en": "Sorry, can I just get past?"
+   },
+   "note": "Dutch uses English 'sorry' all the time — for apologies and to get attention.",
+   "freq": 199
+  },
+  {
+   "id": "nl1-pardon",
+   "kind": "word",
+   "sprint": true,
+   "target": "Pardon",
+   "en": "Excuse me / Pardon?",
+   "phon": "par-DON",
+   "pos": "interjection",
+   "register": "neutral",
+   "tags": [
+    "greet",
+    "basics"
+   ],
+   "ex": {
+    "t": "Pardon, waar is het toilet?",
+    "en": "Excuse me, where is the toilet?"
+   },
+   "freq": 697
+  },
+  {
+   "id": "nl1-even",
+   "kind": "word",
+   "sprint": true,
+   "target": "even",
+   "en": "just / quickly (softener)",
+   "phon": "AY-və",
+   "pos": "adv",
+   "register": "neutral",
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Mag ik even betalen?",
+    "en": "Could I just pay?"
+   },
+   "note": "One of the most Dutch words there is. Adding 'even' makes any request sound relaxed and polite: 'Momentje, ik kijk even.' (One moment, I'll just look.)",
+   "freq": 114
+  },
+  {
+   "id": "nl1-jahoor",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ja hoor! / Nee hoor!",
+   "en": "Sure! / No, not at all!",
+   "phon": "yah HOHR / nay HOHR",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Kan ik hier pinnen? — Ja hoor!",
+    "en": "Can I pay by card here? — Sure!"
+   },
+   "note": "'hoor' softens and reassures. 'Nee hoor' is a friendly 'no, don't worry'.",
+   "freq": 278
+  },
+  {
+   "id": "nl1-natuurlijk",
+   "kind": "word",
+   "sprint": true,
+   "target": "Natuurlijk!",
+   "en": "Of course!",
+   "phon": "nah-TUUR-lək (ü); fast: 'TUUR-lək'",
+   "pos": "adv",
+   "register": "neutral",
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Mag ik hier zitten? — Natuurlijk!",
+    "en": "Can I sit here? — Of course!"
+   },
+   "cognate": {
+    "de": "natürlich",
+    "en": "naturally"
+   },
+   "note": "In casual speech it shrinks to 'tuurlijk'.",
+   "freq": 208
+  },
+  {
+   "id": "nl1-top",
+   "kind": "word",
+   "sprint": false,
+   "target": "Top!",
+   "en": "Great! / Perfect!",
+   "phon": "top",
+   "pos": "interjection",
+   "register": "informal",
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Om zes uur? Top!",
+    "en": "At six? Great!"
+   },
+   "note": "Very common casual approval. Also 'Super!' and 'Lekker!'.",
+   "freq": 1521
+  },
+  {
+   "id": "nl1-lekker",
+   "kind": "word",
+   "sprint": true,
+   "target": "lekker",
+   "en": "tasty / nice / lovely",
+   "phon": "LEK-kər",
+   "pos": "adj",
+   "register": "neutral",
+   "tags": [
+    "cafe",
+    "talk"
+   ],
+   "ex": {
+    "t": "De koffie is lekker!",
+    "en": "The coffee is nice!"
+   },
+   "cognate": {
+    "de": "lecker"
+   },
+   "note": "Not just for food: 'lekker weer' (nice weather), 'lekker slapen' (sleep well).",
+   "freq": 447
+  },
+  {
+   "id": "nl1-spreektuengels",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Spreekt u Engels?",
+   "en": "Do you speak English?",
+   "phon": "SPRAYKT uu ENG-əls",
+   "pos": "phrase",
+   "register": "formal",
+   "informal": "Spreek je Engels?",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Pardon, spreekt u Engels?",
+    "en": "Excuse me, do you speak English?"
+   },
+   "cognate": {
+    "de": "Sprechen Sie Englisch?"
+   },
+   "freq": 1604
+  },
+  {
+   "id": "nl1-beetjenl",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ik spreek een beetje Nederlands.",
+   "en": "I speak a little Dutch.",
+   "phon": "ən BAY-tyə NAY-dər-lants",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "basics",
+    "talk"
+   ],
+   "ex": {
+    "t": "Sorry, ik spreek een beetje Nederlands.",
+    "en": "Sorry, I speak a little Dutch."
+   },
+   "freq": 15076
+  },
+  {
+   "id": "nl1-oefenen",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ik wil graag mijn Nederlands oefenen.",
+   "en": "I'd like to practise my Dutch.",
+   "phon": "OO-fə-nə",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "basics",
+    "talk"
+   ],
+   "ex": {
+    "t": "Nee, dank je. Ik wil graag mijn Nederlands oefenen.",
+    "en": "No thanks. I'd like to practise my Dutch."
+   },
+   "note": "Your key line: Dutch people switch to English fast. This keeps them in Dutch — most are happy to.",
+   "freq": 15076
+  },
+  {
+   "id": "nl1-begrijp",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ik begrijp het niet.",
+   "en": "I don't understand.",
+   "phon": "ik bə-KHRAYP ət neet",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Sorry, ik begrijp het niet.",
+    "en": "Sorry, I don't understand."
+   },
+   "cognate": {
+    "de": "Ich begreife es nicht"
+   },
+   "note": "Casual spoken version: 'Ik snap het niet.'",
+   "freq": 325
+  },
+  {
+   "id": "nl1-herhalen",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Kunt u dat herhalen?",
+   "en": "Could you repeat that?",
+   "phon": "kunt uu dat her-HAH-lə",
+   "pos": "phrase",
+   "register": "formal",
+   "informal": "Kun je dat herhalen?",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Sorry, kunt u dat herhalen?",
+    "en": "Sorry, could you repeat that?"
+   },
+   "note": "Quick alternative: 'Nog een keer?' (Once more?)",
+   "freq": 4130
+  },
+  {
+   "id": "nl1-langzamer",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Kunt u wat langzamer praten?",
+   "en": "Could you speak a bit slower?",
+   "phon": "LANG-zah-mər PRAH-tə",
+   "pos": "phrase",
+   "register": "formal",
+   "informal": "Kun je wat langzamer praten?",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Sorry, kunt u wat langzamer praten?",
+    "en": "Sorry, could you speak a bit slower?"
+   },
+   "cognate": {
+    "de": "langsamer"
+   },
+   "freq": 4915
+  },
+  {
+   "id": "nl1-watzeiu",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Sorry, wat zei u?",
+   "en": "Sorry, what did you say?",
+   "phon": "wat ZAY uu",
+   "pos": "phrase",
+   "register": "formal",
+   "informal": "Sorry, wat zei je?",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Sorry, wat zei je?",
+    "en": "Sorry, what did you say?"
+   },
+   "note": "'zei' is the past of 'zeggen' (to say). Just learn the whole line.",
+   "freq": 199
+  },
+  {
+   "id": "nl1-betekent",
+   "kind": "chunk",
+   "sprint": false,
+   "target": "Wat betekent ___?",
+   "en": "What does ___ mean?",
+   "phon": "wat bə-TAY-kənt",
+   "pos": "phrase",
+   "register": "neutral",
+   "slots": [
+    "dit",
+    "dat woord",
+    "'gezellig'"
+   ],
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Wat betekent dit?",
+    "en": "What does this mean?"
+   },
+   "cognate": {
+    "de": "bedeuten"
+   },
+   "freq": 387
+  },
+  {
+   "id": "nl1-hoezegje",
+   "kind": "chunk",
+   "sprint": false,
+   "target": "Hoe zeg je ___ in het Nederlands?",
+   "en": "How do you say ___ in Dutch?",
+   "phon": "hoo ZEKH yə",
+   "pos": "phrase",
+   "register": "neutral",
+   "slots": [
+    "'receipt'",
+    "'bill'"
+   ],
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Hoe zeg je 'receipt' in het Nederlands?",
+    "en": "How do you say 'receipt' in Dutch?"
+   },
+   "freq": 15076
+  },
+  {
+   "id": "nl1-magik",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Mag ik ___?",
+   "en": "Could I have ___? / May I ___?",
+   "phon": "MAKH ik",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "een koffie",
+    "een glas water",
+    "de rekening"
+   ],
+   "tags": [
+    "cafe",
+    "shop",
+    "basics"
+   ],
+   "ex": {
+    "t": "Mag ik een koffie?",
+    "en": "Could I have a coffee?"
+   },
+   "cognate": {
+    "de": "Darf ich…? (mögen)",
+    "en": "may I"
+   },
+   "note": "The most useful Dutch request frame. Add 'even' and 'alstublieft' to sound natural: 'Mag ik even de rekening, alstublieft?'",
+   "freq": 142
+  },
+  {
+   "id": "nl1-wilgraag",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ik wil graag ___.",
+   "en": "I'd like ___.",
+   "phon": "ik wil KHRAAKH",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "een biertje",
+    "twee broodjes",
+    "betalen"
+   ],
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Ik wil graag twee broodjes.",
+    "en": "I'd like two rolls."
+   },
+   "cognate": {
+    "de": "Ich möchte gern…"
+   },
+   "note": "Polite and natural. 'Ik wil' without 'graag' sounds blunt.",
+   "freq": 214
+  },
+  {
+   "id": "nl1-heeftu",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Heeft u ___?",
+   "en": "Do you have ___?",
+   "phon": "HAYFT uu",
+   "pos": "frame",
+   "register": "formal",
+   "informal": "Heb je ___?",
+   "slots": [
+    "wifi",
+    "een tas",
+    "ook thee"
+   ],
+   "tags": [
+    "cafe",
+    "shop",
+    "hotel"
+   ],
+   "ex": {
+    "t": "Heeft u ook thee?",
+    "en": "Do you have tea as well?"
+   },
+   "cognate": {
+    "de": "Haben Sie…?"
+   },
+   "note": "Asking a business (not one person)? You'll also hear 'Hebben jullie ___?' (Do you all have…?).",
+   "freq": 46
+  },
+  {
+   "id": "nl1-waaris",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Waar is ___?",
+   "en": "Where is ___?",
+   "phon": "WAHR is",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "het toilet",
+    "het station",
+    "de supermarkt"
+   ],
+   "tags": [
+    "transport",
+    "basics"
+   ],
+   "ex": {
+    "t": "Pardon, waar is het toilet?",
+    "en": "Excuse me, where is the toilet?"
+   },
+   "cognate": {
+    "de": "Wo ist…?",
+    "en": "where is"
+   },
+   "freq": 56
+  },
+  {
+   "id": "nl1-iserbuurt",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Is er ___ in de buurt?",
+   "en": "Is there ___ near here?",
+   "phon": "is ər … in də BUURT (ü)",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "een supermarkt",
+    "een apotheek",
+    "een pinautomaat"
+   ],
+   "tags": [
+    "transport",
+    "shop",
+    "basics"
+   ],
+   "ex": {
+    "t": "Is er een supermarkt in de buurt?",
+    "en": "Is there a supermarket near here?"
+   },
+   "note": "'de buurt' = the neighbourhood. 'pinautomaat' = cash machine.",
+   "freq": 536
+  },
+  {
+   "id": "nl1-hoeveel",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Hoeveel kost ___?",
+   "en": "How much is ___?",
+   "phon": "hoo-FAYL kost",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "dit",
+    "dat",
+    "een kaartje"
+   ],
+   "tags": [
+    "shop"
+   ],
+   "ex": {
+    "t": "Hoeveel kost dit?",
+    "en": "How much is this?"
+   },
+   "cognate": {
+    "de": "Wie viel kostet…?",
+    "en": "how much does … cost"
+   },
+   "note": "Shorter spoken version: 'Wat kost dit?'",
+   "freq": 1049
+  },
+  {
+   "id": "nl1-kanikhier",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Kan ik hier ___?",
+   "en": "Can I ___ here?",
+   "phon": "KAN ik heer",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "pinnen",
+    "betalen",
+    "zitten"
+   ],
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Kan ik hier pinnen?",
+    "en": "Can I pay by card here?"
+   },
+   "cognate": {
+    "de": "Kann ich hier…?"
+   },
+   "note": "'pinnen' = pay by card (from PIN). Very Dutch, very useful.",
+   "freq": 41
+  },
+  {
+   "id": "nl1-opzoek",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Ik ben op zoek naar ___.",
+   "en": "I'm looking for ___.",
+   "phon": "ik ben op ZOOK nahr",
+   "pos": "frame",
+   "register": "neutral",
+   "slots": [
+    "het station",
+    "een bakker",
+    "dit adres"
+   ],
+   "tags": [
+    "transport",
+    "shop"
+   ],
+   "ex": {
+    "t": "Ik ben op zoek naar het station.",
+    "en": "I'm looking for the station."
+   },
+   "cognate": {
+    "de": "auf der Suche nach"
+   },
+   "note": "Shorter: 'Ik zoek ___.'",
+   "freq": 353
+  },
+  {
+   "id": "nl1-vraag",
+   "kind": "chunk",
+   "sprint": false,
+   "target": "Mag ik iets vragen?",
+   "en": "Can I ask something?",
+   "phon": "makh ik eets FRAH-khə",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "basics",
+    "problem"
+   ],
+   "ex": {
+    "t": "Goedemiddag, mag ik iets vragen?",
+    "en": "Good afternoon, can I ask something?"
+   },
+   "cognate": {
+    "de": "Darf ich etwas fragen?"
+   },
+   "freq": 253
+  },
+  {
+   "id": "nl1-datwashet",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Nee, dat was het.",
+   "en": "No, that's all.",
+   "phon": "nay, dat WAS ət",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Anders nog iets? — Nee, dat was het.",
+    "en": "Anything else? — No, that's all."
+   },
+   "note": "The standard answer to 'Anders nog iets?'. Also: 'Nee, dank je.'",
+   "freq": 53
+  },
+  {
+   "id": "nl1-nognniet",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Nee, nog niet.",
+   "en": "No, not yet.",
+   "phon": "nay, nokh NEET",
+   "pos": "phrase",
+   "register": "neutral",
+   "tags": [
+    "shop",
+    "cafe"
+   ],
+   "ex": {
+    "t": "Wordt u al geholpen? — Nee, nog niet.",
+    "en": "Are you being served? — No, not yet."
+   },
+   "freq": 53
+  },
+  {
+   "id": "nl1-jijook",
+   "kind": "chunk",
+   "sprint": true,
+   "target": "Dank je, jij ook!",
+   "en": "Thanks, you too!",
+   "phon": "yay OHK",
+   "pos": "phrase",
+   "register": "informal",
+   "formal": "Dank u, u ook!",
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Fijne dag nog! — Dank je, jij ook!",
+    "en": "Have a nice day! — Thanks, you too!"
+   },
+   "freq": 165
+  },
+  {
+   "id": "nl1-l-zegthetmaar",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Zegt u het maar.",
+   "en": "What can I get you? / Go ahead.",
+   "phon": "ZEKHT uu ət mahr",
+   "pos": "phrase",
+   "register": "formal",
+   "variants": [
+    "Zeg het maar.",
+    "Wat mag het zijn?",
+    "Wat kan ik voor u doen?"
+   ],
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Goedemorgen! Zegt u het maar.",
+    "en": "Good morning! What can I get you?"
+   },
+   "note": "Literally 'just say it'. You'll hear it at every counter. Answer with what you want: 'Een koffie, graag.'",
+   "freq": 218
+  },
+  {
+   "id": "nl1-l-geholpen",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Wordt u al geholpen?",
+   "en": "Are you being served?",
+   "phon": "wort uu al khə-HOL-pə",
+   "pos": "phrase",
+   "register": "formal",
+   "variants": [
+    "Bent u al geholpen?",
+    "Ben je al geholpen?",
+    "Kan ik u helpen?",
+    "Kan ik je helpen?"
+   ],
+   "tags": [
+    "shop",
+    "cafe"
+   ],
+   "ex": {
+    "t": "Goedemiddag, wordt u al geholpen?",
+    "en": "Good afternoon, are you being served?"
+   },
+   "note": "Answer: 'Nee, nog niet.' or 'Ja, dank u.' 'geholpen' = helped (German 'geholfen').",
+   "freq": 1312
+  },
+  {
+   "id": "nl1-l-andersnog",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Anders nog iets?",
+   "en": "Anything else?",
+   "phon": "AN-dərs nokh EETS",
+   "pos": "phrase",
+   "register": "neutral",
+   "variants": [
+    "Verder nog iets?",
+    "Was dat het?",
+    "Nog iets anders?",
+    "Dat was het?"
+   ],
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Twee broodjes. Anders nog iets?",
+    "en": "Two rolls. Anything else?"
+   },
+   "note": "Answer: 'Nee, dat was het.' (No, that's all).",
+   "freq": 166
+  },
+  {
+   "id": "nl1-l-momentje",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Een momentje.",
+   "en": "One moment.",
+   "phon": "ən mo-MEN-tyə",
+   "pos": "phrase",
+   "register": "neutral",
+   "variants": [
+    "Momentje!",
+    "Een ogenblikje.",
+    "Ik kom zo bij u."
+   ],
+   "tags": [
+    "cafe",
+    "shop",
+    "hotel"
+   ],
+   "ex": {
+    "t": "Een momentje, ik kom zo bij u.",
+    "en": "One moment, I'll be right with you."
+   },
+   "note": "'Ik kom zo bij u' = I'll be with you shortly. The -je ending makes things small and friendly.",
+   "freq": 1611
+  },
+  {
+   "id": "nl1-l-fijnedag",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Fijne dag nog!",
+   "en": "Have a nice day!",
+   "phon": "FAY-nə DAKH nokh",
+   "pos": "phrase",
+   "register": "neutral",
+   "variants": [
+    "Fijne dag!",
+    "Prettige dag nog!",
+    "Fijne avond nog!",
+    "Nog een fijne dag!"
+   ],
+   "tags": [
+    "greet",
+    "shop",
+    "cafe"
+   ],
+   "ex": {
+    "t": "Dank u wel. Fijne dag nog!",
+    "en": "Thank you. Have a nice day!"
+   },
+   "note": "Reply: 'Dank je, jij ook!' / 'Dank u, u ook!'",
+   "freq": 1337
+  },
+  {
+   "id": "nl1-l-geendank",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Geen dank.",
+   "en": "You're welcome / Don't mention it.",
+   "phon": "khayn DANK",
+   "pos": "phrase",
+   "register": "neutral",
+   "variants": [
+    "Graag gedaan.",
+    "Geen probleem.",
+    "Niets te danken."
+   ],
+   "tags": [
+    "greet"
+   ],
+   "ex": {
+    "t": "Bedankt! — Geen dank.",
+    "en": "Thanks! — Don't mention it."
+   },
+   "freq": 165
+  },
+  {
+   "id": "nl1-l-datisdan",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Dat is dan ___ euro.",
+   "en": "That'll be ___ euros.",
+   "phon": "dat is DAN … EU-roh",
+   "pos": "phrase",
+   "register": "neutral",
+   "slots": [
+    "vier",
+    "twaalf",
+    "zeven",
+    "drie"
+   ],
+   "variants": [
+    "Dat wordt dan ___ euro.",
+    "Dat is ___ euro, alstublieft.",
+    "___ euro, alsjeblieft."
+   ],
+   "tags": [
+    "shop",
+    "cafe",
+    "numbers"
+   ],
+   "ex": {
+    "t": "Dat is dan vier euro.",
+    "en": "That'll be four euros."
+   },
+   "note": "'dan' here just means 'so / then' — a filler you hear in every price.",
+   "freq": 3426
+  },
+  {
+   "id": "nl1-l-engels",
+   "kind": "listen",
+   "sprint": true,
+   "target": "Zullen we maar Engels praten?",
+   "en": "Shall we just speak English?",
+   "phon": "ZUL-lə wə mahr ENG-əls PRAH-tə",
+   "pos": "phrase",
+   "register": "neutral",
+   "variants": [
+    "Ik spreek ook Engels, hoor.",
+    "Engels is ook goed, hoor.",
+    "Do you speak English?"
+   ],
+   "tags": [
+    "basics",
+    "talk"
+   ],
+   "ex": {
+    "t": "O, je bent Engels? Zullen we maar Engels praten?",
+    "en": "Oh, you're English? Shall we just speak English?"
+   },
+   "note": "Very common in the Netherlands. Answer: 'Nee, dank je. Ik wil graag mijn Nederlands oefenen.'",
+   "freq": 1604
+  },
+  {
+   "id": "nl1-koffie",
+   "kind": "word",
+   "sprint": true,
+   "target": "de koffie",
+   "en": "the coffee",
+   "phon": "KOF-fee",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "cafe"
+   ],
+   "ex": {
+    "t": "Twee koffie, graag.",
+    "en": "Two coffees, please."
+   },
+   "cognate": {
+    "de": "der Kaffee",
+    "en": "coffee"
+   },
+   "note": "Ordering, people say 'twee koffie' (no plural -s needed).",
+   "freq": 677
+  },
+  {
+   "id": "nl1-thee",
+   "kind": "word",
+   "sprint": true,
+   "target": "de thee",
+   "en": "the tea",
+   "phon": "tay",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "cafe"
+   ],
+   "ex": {
+    "t": "Een thee, graag.",
+    "en": "A tea, please."
+   },
+   "cognate": {
+    "de": "der Tee",
+    "en": "tea"
+   },
+   "freq": 1204
+  },
+  {
+   "id": "nl1-water",
+   "kind": "word",
+   "sprint": true,
+   "target": "een glas water",
+   "en": "a glass of water",
+   "phon": "ən khlas WAH-tər",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "cafe"
+   ],
+   "ex": {
+    "t": "Mag ik een glas water?",
+    "en": "Could I have a glass of water?"
+   },
+   "cognate": {
+    "de": "ein Glas Wasser",
+    "en": "glass of water"
+   },
+   "note": "Tap water: 'kraanwater'. You may need to ask for it specifically.",
+   "freq": 1300
+  },
+  {
+   "id": "nl1-broodje",
+   "kind": "word",
+   "sprint": true,
+   "target": "het broodje",
+   "en": "the bread roll / sandwich",
+   "phon": "BROHT-yə",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "cafe",
+    "shop"
+   ],
+   "ex": {
+    "t": "Mag ik een broodje kaas?",
+    "en": "Could I have a cheese roll?"
+   },
+   "cognate": {
+    "de": "das Brötchen",
+    "en": "bread"
+   },
+   "note": "Plural: broodjes. The standard Dutch lunch.",
+   "freq": 3960
+  },
+  {
+   "id": "nl1-toilet",
+   "kind": "word",
+   "sprint": true,
+   "target": "het toilet",
+   "en": "the toilet",
+   "phon": "twah-LET",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "cafe",
+    "basics"
+   ],
+   "ex": {
+    "t": "Waar is het toilet?",
+    "en": "Where is the toilet?"
+   },
+   "note": "Also 'de wc' (way-say).",
+   "freq": 1719
+  },
+  {
+   "id": "nl1-euro",
+   "kind": "word",
+   "sprint": true,
+   "target": "de euro",
+   "en": "the euro",
+   "phon": "EU-roh (eu = German ö)",
+   "pos": "noun",
+   "register": "neutral",
+   "tags": [
+    "shop",
+    "numbers"
+   ],
+   "ex": {
+    "t": "Het kost vijf euro.",
+    "en": "It costs five euros."
+   },
+   "note": "Prices: 'vier euro vijftig' = €4.50. No plural: 'tien euro'.",
+   "freq": 3426
+  },
+  {
+   "id": "nl1-dit",
+   "kind": "word",
+   "sprint": true,
+   "target": "dit / dat",
+   "en": "this / that",
+   "phon": "dit / dat",
+   "pos": "pron",
+   "register": "neutral",
+   "tags": [
+    "shop",
+    "basics"
+   ],
+   "ex": {
+    "t": "Ik wil graag dit, niet dat.",
+    "en": "I'd like this, not that."
+   },
+   "cognate": {
+    "de": "dies / das",
+    "en": "this / that"
+   },
+   "freq": 30
+  },
+  {
+   "id": "nl1-hier",
+   "kind": "word",
+   "sprint": true,
+   "target": "hier / daar",
+   "en": "here / there",
+   "phon": "heer / dahr",
+   "pos": "adv",
+   "register": "neutral",
+   "tags": [
+    "transport",
+    "basics"
+   ],
+   "ex": {
+    "t": "Het toilet is daar.",
+    "en": "The toilet is there."
+   },
+   "cognate": {
+    "de": "hier / da",
+    "en": "here / there"
+   },
+   "freq": 72
+  },
+  {
+   "id": "nl1-of",
+   "kind": "word",
+   "sprint": true,
+   "target": "of",
+   "en": "or",
+   "phon": "of",
+   "pos": "conj",
+   "register": "neutral",
+   "tags": [
+    "basics"
+   ],
+   "ex": {
+    "t": "Koffie of thee?",
+    "en": "Coffee or tea?"
+   },
+   "note": "False friend: Dutch 'of' = or, not 'of'. (German 'oder').",
+   "freq": 63
+  },
+  {
+   "id": "nl1-leuk",
+   "kind": "word",
+   "sprint": false,
+   "target": "leuk",
+   "en": "nice / fun",
+   "phon": "leuk (eu = German ö)",
+   "pos": "adj",
+   "register": "neutral",
+   "tags": [
+    "talk"
+   ],
+   "ex": {
+    "t": "O, leuk!",
+    "en": "Oh, nice!"
+   },
+   "note": "Dutch people say 'leuk' constantly: 'Wat leuk!' = How nice!",
+   "freq": 207
+  },
+  {
+   "id": "nl1-n1",
+   "kind": "word",
+   "sprint": true,
+   "target": "één",
+   "en": "one (1)",
+   "phon": "ayn",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Eén koffie, graag.",
+    "en": "One coffee, please."
+   },
+   "note": "Accents only show it's 'one', not 'a': een = a, één = one. Same sound when stressed."
+  },
+  {
+   "id": "nl1-n2",
+   "kind": "word",
+   "sprint": true,
+   "target": "twee",
+   "en": "two (2)",
+   "phon": "tway",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Twee broodjes, graag.",
+    "en": "Two rolls, please."
+   },
+   "cognate": {
+    "de": "zwei",
+    "en": "two"
+   },
+   "freq": 127
+  },
+  {
+   "id": "nl1-n3",
+   "kind": "word",
+   "sprint": true,
+   "target": "drie",
+   "en": "three (3)",
+   "phon": "dree",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Dat is drie euro.",
+    "en": "That's three euros."
+   },
+   "cognate": {
+    "de": "drei"
+   },
+   "freq": 217
+  },
+  {
+   "id": "nl1-n4",
+   "kind": "word",
+   "sprint": true,
+   "target": "vier",
+   "en": "four (4)",
+   "phon": "feer",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Een tafel voor vier?",
+    "en": "A table for four?"
+   },
+   "cognate": {
+    "de": "vier"
+   },
+   "freq": 394
+  },
+  {
+   "id": "nl1-n5",
+   "kind": "word",
+   "sprint": true,
+   "target": "vijf",
+   "en": "five (5)",
+   "phon": "fayf",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Vijf minuten lopen.",
+    "en": "Five minutes' walk."
+   },
+   "cognate": {
+    "de": "fünf"
+   },
+   "freq": 367
+  },
+  {
+   "id": "nl1-n6",
+   "kind": "word",
+   "sprint": true,
+   "target": "zes",
+   "en": "six (6)",
+   "phon": "zes",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Het is zes euro.",
+    "en": "It's six euros."
+   },
+   "cognate": {
+    "de": "sechs"
+   },
+   "freq": 492
+  },
+  {
+   "id": "nl1-n7",
+   "kind": "word",
+   "sprint": true,
+   "target": "zeven",
+   "en": "seven (7)",
+   "phon": "ZAY-və",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Om zeven uur.",
+    "en": "At seven o'clock."
+   },
+   "cognate": {
+    "de": "sieben"
+   },
+   "freq": 741
+  },
+  {
+   "id": "nl1-n8",
+   "kind": "word",
+   "sprint": true,
+   "target": "acht",
+   "en": "eight (8)",
+   "phon": "akht",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Kamer acht.",
+    "en": "Room eight."
+   },
+   "cognate": {
+    "de": "acht"
+   },
+   "freq": 717
+  },
+  {
+   "id": "nl1-n9",
+   "kind": "word",
+   "sprint": true,
+   "target": "negen",
+   "en": "nine (9)",
+   "phon": "NAY-khə",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Spoor negen.",
+    "en": "Platform nine."
+   },
+   "cognate": {
+    "de": "neun"
+   },
+   "freq": 1031
+  },
+  {
+   "id": "nl1-n10",
+   "kind": "word",
+   "sprint": true,
+   "target": "tien",
+   "en": "ten (10)",
+   "phon": "teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Tien minuten.",
+    "en": "Ten minutes."
+   },
+   "cognate": {
+    "de": "zehn",
+    "en": "ten"
+   },
+   "freq": 481
+  },
+  {
+   "id": "nl1-n11",
+   "kind": "word",
+   "sprint": true,
+   "target": "elf",
+   "en": "eleven (11)",
+   "phon": "elf",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Het is elf euro.",
+    "en": "It's eleven euros."
+   },
+   "cognate": {
+    "de": "elf"
+   },
+   "freq": 2059
+  },
+  {
+   "id": "nl1-n12",
+   "kind": "word",
+   "sprint": true,
+   "target": "twaalf",
+   "en": "twelve (12)",
+   "phon": "twahlf",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Twaalf euro, alstublieft.",
+    "en": "Twelve euros, please."
+   },
+   "cognate": {
+    "de": "zwölf",
+    "en": "twelve"
+   },
+   "freq": 1544
+  },
+  {
+   "id": "nl1-n13",
+   "kind": "word",
+   "sprint": true,
+   "target": "dertien",
+   "en": "thirteen (13)",
+   "phon": "DER-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Bus dertien.",
+    "en": "Bus thirteen."
+   },
+   "note": "Not 'drie-tien' — dertien.",
+   "freq": 5668
+  },
+  {
+   "id": "nl1-n14",
+   "kind": "word",
+   "sprint": true,
+   "target": "veertien",
+   "en": "fourteen (14)",
+   "phon": "FAYR-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Veertien dagen.",
+    "en": "Fourteen days (a fortnight)."
+   },
+   "note": "Not 'vier-tien' — veertien.",
+   "freq": 5715
+  },
+  {
+   "id": "nl1-n15",
+   "kind": "word",
+   "sprint": true,
+   "target": "vijftien",
+   "en": "fifteen (15)",
+   "phon": "FAYF-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Vijftien minuten.",
+    "en": "Fifteen minutes."
+   },
+   "freq": 2927
+  },
+  {
+   "id": "nl1-n16",
+   "kind": "word",
+   "sprint": true,
+   "target": "zestien",
+   "en": "sixteen (16)",
+   "phon": "ZES-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Het kost zestien euro.",
+    "en": "It costs sixteen euros."
+   },
+   "freq": 5282
+  },
+  {
+   "id": "nl1-n17",
+   "kind": "word",
+   "sprint": true,
+   "target": "zeventien",
+   "en": "seventeen (17)",
+   "phon": "ZAY-vən-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Kamer zeventien.",
+    "en": "Room seventeen."
+   },
+   "freq": 7554
+  },
+  {
+   "id": "nl1-n18",
+   "kind": "word",
+   "sprint": true,
+   "target": "achttien",
+   "en": "eighteen (18)",
+   "phon": "AKHT-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Spoor achttien.",
+    "en": "Platform eighteen."
+   },
+   "freq": 6223
+  },
+  {
+   "id": "nl1-n19",
+   "kind": "word",
+   "sprint": true,
+   "target": "negentien",
+   "en": "nineteen (19)",
+   "phon": "NAY-khən-teen",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Negentien euro.",
+    "en": "Nineteen euros."
+   },
+   "freq": 11961
+  },
+  {
+   "id": "nl1-n20",
+   "kind": "word",
+   "sprint": true,
+   "target": "twintig",
+   "en": "twenty (20)",
+   "phon": "TWIN-təkh",
+   "pos": "num",
+   "register": "neutral",
+   "tags": [
+    "numbers"
+   ],
+   "ex": {
+    "t": "Twintig minuten met de trein.",
+    "en": "Twenty minutes by train."
+   },
+   "cognate": {
+    "de": "zwanzig",
+    "en": "twenty"
+   },
+   "freq": 1699
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "nl1-d-koffie",
+   "title": "At the coffee counter",
+   "scenario": "cafe",
+   "speakers": {
+    "A": "Barista",
+    "B": "You"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Goedemorgen! Zegt u het maar.",
+     "en": "Good morning! What can I get you?"
+    },
+    {
+     "s": "B",
+     "t": "Goedemorgen. Mag ik een koffie, alstublieft?",
+     "en": "Good morning. Could I have a coffee, please?"
+    },
+    {
+     "s": "A",
+     "t": "Natuurlijk. Anders nog iets?",
+     "en": "Of course. Anything else?"
+    },
+    {
+     "s": "B",
+     "t": "Ja, een glas water, graag.",
+     "en": "Yes, a glass of water, please."
+    },
+    {
+     "s": "A",
+     "t": "Prima. Dat is dan vier euro.",
+     "en": "Fine. That'll be four euros."
+    },
+    {
+     "s": "B",
+     "t": "Alstublieft.",
+     "en": "Here you are."
+    },
+    {
+     "s": "A",
+     "t": "Dank u wel. Fijne dag nog!",
+     "en": "Thank you. Have a nice day!"
+    },
+    {
+     "s": "B",
+     "t": "Dank u, u ook!",
+     "en": "Thanks, you too!"
+    }
+   ],
+   "q": [
+    {
+     "q": "What did you order?",
+     "opts": [
+      "A coffee and a glass of water",
+      "Two coffees",
+      "A tea and water",
+      "Just a coffee"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much was it?",
+     "opts": [
+      "€4",
+      "€14",
+      "€3",
+      "€40"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the barista wish you?",
+     "opts": [
+      "A nice day",
+      "A good trip",
+      "A good evening",
+      "Enjoy your meal"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "nl1-d-engels",
+   "title": "Do you speak English?",
+   "scenario": "basics",
+   "speakers": {
+    "A": "Local",
+    "B": "You"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hallo, kan ik je helpen?",
+     "en": "Hello, can I help you?"
+    },
+    {
+     "s": "B",
+     "t": "Hallo! Spreek je Engels?",
+     "en": "Hello! Do you speak English?"
+    },
+    {
+     "s": "A",
+     "t": "Ja hoor. Zullen we maar Engels praten?",
+     "en": "Sure. Shall we just speak English?"
+    },
+    {
+     "s": "B",
+     "t": "Nee, dank je. Ik wil graag mijn Nederlands oefenen.",
+     "en": "No thanks. I'd like to practise my Dutch."
+    },
+    {
+     "s": "A",
+     "t": "O, leuk! Zeg het maar.",
+     "en": "Oh, nice! Go ahead."
+    },
+    {
+     "s": "B",
+     "t": "Waar is het station?",
+     "en": "Where is the station?"
+    },
+    {
+     "s": "A",
+     "t": "Het station? Dat is hier in de buurt. Tien minuten lopen.",
+     "en": "The station? That's near here. Ten minutes' walk."
+    },
+    {
+     "s": "B",
+     "t": "Dank je wel!",
+     "en": "Thank you!"
+    },
+    {
+     "s": "A",
+     "t": "Graag gedaan. Doei!",
+     "en": "You're welcome. Bye!"
+    }
+   ],
+   "q": [
+    {
+     "q": "What does the local offer?",
+     "opts": [
+      "To speak English",
+      "To walk you there",
+      "To call a taxi",
+      "To speak more slowly"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why do you say no?",
+     "opts": [
+      "You want to practise Dutch",
+      "You don't speak English",
+      "You're in a hurry",
+      "You know the way"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How far is the station?",
+     "opts": [
+      "Ten minutes on foot",
+      "Two minutes on foot",
+      "Ten minutes by bus",
+      "Twenty minutes on foot"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "nl1-d-bakker",
+   "title": "At the bakery",
+   "scenario": "shop",
+   "speakers": {
+    "A": "Baker",
+    "B": "You"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Goedemiddag! Wordt u al geholpen?",
+     "en": "Good afternoon! Are you being served?"
+    },
+    {
+     "s": "B",
+     "t": "Nee, nog niet.",
+     "en": "No, not yet."
+    },
+    {
+     "s": "A",
+     "t": "Zegt u het maar.",
+     "en": "What can I get you?"
+    },
+    {
+     "s": "B",
+     "t": "Ik wil graag twee broodjes.",
+     "en": "I'd like two rolls."
+    },
+    {
+     "s": "A",
+     "t": "Twee broodjes. Verder nog iets?",
+     "en": "Two rolls. Anything else?"
+    },
+    {
+     "s": "B",
+     "t": "Heeft u ook koffie?",
+     "en": "Do you have coffee too?"
+    },
+    {
+     "s": "A",
+     "t": "Nee, sorry, geen koffie.",
+     "en": "No, sorry, no coffee."
+    },
+    {
+     "s": "B",
+     "t": "Oké, dan was dat het.",
+     "en": "OK, then that's all."
+    },
+    {
+     "s": "A",
+     "t": "Dat wordt dan zes euro.",
+     "en": "That'll be six euros."
+    },
+    {
+     "s": "B",
+     "t": "Kan ik hier pinnen?",
+     "en": "Can I pay by card here?"
+    },
+    {
+     "s": "A",
+     "t": "Ja hoor. Dank u wel, fijne dag!",
+     "en": "Sure. Thank you, have a nice day!"
+    }
+   ],
+   "q": [
+    {
+     "q": "What does the baker ask first?",
+     "opts": [
+      "Whether you're already being served",
+      "What you'd like to drink",
+      "If you want a bag",
+      "Whether you have a card"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do you buy?",
+     "opts": [
+      "Two rolls",
+      "Two coffees",
+      "A roll and a coffee",
+      "Twelve rolls"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is it?",
+     "opts": [
+      "€6",
+      "€16",
+      "€7",
+      "€2"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How do you pay?",
+     "opts": [
+      "By card",
+      "In cash",
+      "By phone",
+      "You don't pay"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "nl1-d-toilet",
+   "title": "Toilet and wifi",
+   "scenario": "cafe",
+   "speakers": {
+    "A": "You",
+    "B": "Waiter"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Pardon, mag ik iets vragen?",
+     "en": "Excuse me, can I ask something?"
+    },
+    {
+     "s": "B",
+     "t": "Natuurlijk.",
+     "en": "Of course."
+    },
+    {
+     "s": "A",
+     "t": "Waar is het toilet?",
+     "en": "Where is the toilet?"
+    },
+    {
+     "s": "B",
+     "t": "Het toilet is daar, achterin.",
+     "en": "The toilet is over there, at the back."
+    },
+    {
+     "s": "A",
+     "t": "Dank u. En heeft u wifi?",
+     "en": "Thanks. And do you have wifi?"
+    },
+    {
+     "s": "B",
+     "t": "Ja hoor. Het wachtwoord is koffie twaalf.",
+     "en": "Sure. The password is koffie twelve."
+    },
+    {
+     "s": "A",
+     "t": "Sorry, kunt u dat herhalen?",
+     "en": "Sorry, could you repeat that?"
+    },
+    {
+     "s": "B",
+     "t": "Koffie... twaalf.",
+     "en": "Koffie... twelve."
+    },
+    {
+     "s": "A",
+     "t": "Top, dank u wel!",
+     "en": "Great, thank you!"
+    }
+   ],
+   "q": [
+    {
+     "q": "Where is the toilet?",
+     "opts": [
+      "At the back",
+      "Upstairs",
+      "Outside",
+      "Next to the door"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the wifi password?",
+     "opts": [
+      "koffie12",
+      "koffie2",
+      "thee12",
+      "koffie20"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do you ask the waiter to do?",
+     "opts": [
+      "Repeat it",
+      "Write it down",
+      "Speak in English",
+      "Bring the menu"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "nl1-d-host",
+   "title": "Meeting your host",
+   "scenario": "talk",
+   "speakers": {
+    "A": "Sanne",
+    "B": "You"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Hoi! Ik ben Sanne. Welkom!",
+     "en": "Hi! I'm Sanne. Welcome!"
+    },
+    {
+     "s": "B",
+     "t": "Hoi Sanne! Dank je wel.",
+     "en": "Hi Sanne! Thank you."
+    },
+    {
+     "s": "A",
+     "t": "Hoe gaat het?",
+     "en": "How are you?"
+    },
+    {
+     "s": "B",
+     "t": "Goed, dank je. En met jou?",
+     "en": "Good, thanks. And you?"
+    },
+    {
+     "s": "A",
+     "t": "Prima! Spreek je Nederlands?",
+     "en": "Great! Do you speak Dutch?"
+    },
+    {
+     "s": "B",
+     "t": "Een beetje. Kun je wat langzamer praten?",
+     "en": "A little. Could you speak a bit slower?"
+    },
+    {
+     "s": "A",
+     "t": "Natuurlijk, geen probleem. Koffie of thee?",
+     "en": "Of course, no problem. Coffee or tea?"
+    },
+    {
+     "s": "B",
+     "t": "Thee, graag.",
+     "en": "Tea, please."
+    },
+    {
+     "s": "A",
+     "t": "Lekker. Momentje!",
+     "en": "Lovely. One moment!"
+    }
+   ],
+   "q": [
+    {
+     "q": "What's the host's name?",
+     "opts": [
+      "Sanne",
+      "Sandra",
+      "Anne",
+      "Hanna"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do you ask Sanne to do?",
+     "opts": [
+      "Speak more slowly",
+      "Speak English",
+      "Repeat her name",
+      "Show you the room"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do you drink?",
+     "opts": [
+      "Tea",
+      "Coffee",
+      "Water",
+      "Nothing"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "nl1-d-markt",
+   "title": "At the market: how much?",
+   "scenario": "shop",
+   "speakers": {
+    "A": "You",
+    "B": "Seller"
+   },
+   "lines": [
+    {
+     "s": "A",
+     "t": "Goedemiddag. Hoeveel kost dit?",
+     "en": "Good afternoon. How much is this?"
+    },
+    {
+     "s": "B",
+     "t": "Dat? Vijf euro.",
+     "en": "That? Five euros."
+    },
+    {
+     "s": "A",
+     "t": "En dat?",
+     "en": "And that?"
+    },
+    {
+     "s": "B",
+     "t": "Dat is twaalf euro.",
+     "en": "That's twelve euros."
+    },
+    {
+     "s": "A",
+     "t": "Oké. Ik wil graag dit, alstublieft.",
+     "en": "OK. I'd like this one, please."
+    },
+    {
+     "s": "B",
+     "t": "Prima. Anders nog iets?",
+     "en": "Fine. Anything else?"
+    },
+    {
+     "s": "A",
+     "t": "Nee, dat was het.",
+     "en": "No, that's all."
+    },
+    {
+     "s": "B",
+     "t": "Vijf euro dan. Dank je wel!",
+     "en": "Five euros then. Thank you!"
+    },
+    {
+     "s": "A",
+     "t": "Bedankt, doei!",
+     "en": "Thanks, bye!"
+    }
+   ],
+   "q": [
+    {
+     "q": "How much is the first item?",
+     "opts": [
+      "€5",
+      "€15",
+      "€12",
+      "€2"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which do you buy?",
+     "opts": [
+      "The €5 one",
+      "The €12 one",
+      "Both",
+      "Neither"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the seller ask?",
+     "opts": [
+      "Anything else?",
+      "Card or cash?",
+      "Do you want a bag?",
+      "Where are you from?"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ],
+ "roleplays": [
+  {
+   "id": "nl1-r-koffie",
+   "title": "Order a coffee",
+   "scenario": "cafe",
+   "brief": "You're at a café counter. Order a drink, answer their questions and pay.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "local": [
+      {
+       "t": "Goedemorgen! Zegt u het maar.",
+       "en": "Good morning! What can I get you?"
+      },
+      {
+       "t": "Hallo! Wat mag het zijn?",
+       "en": "Hello! What'll it be?"
+      },
+      {
+       "t": "Goedemorgen, wat kan ik voor u doen?",
+       "en": "Good morning, what can I do for you?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "koffie|thee|water|cappuccino|biertje"
+       ],
+       "say": [
+        "Mag ik een koffie, alstublieft?",
+        "Een thee, graag."
+       ],
+       "next": "n2"
+      }
+     ]
+    },
+    "n2": {
+     "local": [
+      {
+       "t": "Natuurlijk. Anders nog iets?",
+       "en": "Of course. Anything else?"
+      },
+      {
+       "t": "Prima. Verder nog iets?",
+       "en": "Fine. Anything else?"
+      },
+      {
+       "t": "Komt eraan. Was dat het?",
+       "en": "Coming up. Was that everything?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "nee|dat was het|niets|niks"
+       ],
+       "say": [
+        "Nee, dat was het.",
+        "Nee, dank u."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "water|broodje|koffie|thee|croissant"
+       ],
+       "say": [
+        "Ja, een glas water, graag."
+       ],
+       "next": "n2b"
+      },
+      {
+       "keys": [
+        "ja"
+       ],
+       "say": [
+        "Ja, dat was het."
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n2b": {
+     "local": [
+      {
+       "t": "Een glas water, prima. Dat was het?",
+       "en": "A glass of water, fine. Is that everything?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "ja|nee|dat was het"
+       ],
+       "say": [
+        "Ja, dat was het."
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "random": [
+      "n3a",
+      "n3b"
+     ]
+    },
+    "n3a": {
+     "local": [
+      {
+       "t": "Dat is dan drie euro.",
+       "en": "That'll be three euros."
+      },
+      {
+       "t": "Dat wordt dan vier euro.",
+       "en": "That'll be four euros then."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "pinnen|pin|kaart"
+       ],
+       "say": [
+        "Kan ik hier pinnen?"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "alstublieft|alsjeblieft|asjeblieft|astublieft|hier"
+       ],
+       "say": [
+        "Alstublieft."
+       ],
+       "next": "n5"
+      }
+     ]
+    },
+    "n3b": {
+     "local": [
+      {
+       "t": "Dat is vijf euro. Pinnen of contant?",
+       "en": "That's five euros. Card or cash?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "pinnen|pin|kaart"
+       ],
+       "say": [
+        "Pinnen, graag."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "contant|cash"
+       ],
+       "say": [
+        "Contant."
+       ],
+       "next": "n5"
+      }
+     ]
+    },
+    "n4": {
+     "local": [
+      {
+       "t": "Ja hoor, dat kan.",
+       "en": "Sure, you can."
+      },
+      {
+       "t": "Natuurlijk. Gaat uw gang.",
+       "en": "Of course. Go ahead."
+      }
+     ],
+     "next": "n5"
+    },
+    "n5": {
+     "local": [
+      {
+       "t": "Dank u wel! Fijne dag nog!",
+       "en": "Thank you! Have a nice day!"
+      },
+      {
+       "t": "Bedankt, prettige dag verder!",
+       "en": "Thanks, have a nice rest of the day!"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "ook|insgelijks|dank|bedankt|doei|dag"
+       ],
+       "say": [
+        "Dank u, u ook!",
+        "Dank je, jij ook!"
+       ],
+       "next": "end"
+      }
+     ]
+    },
+    "end": {
+     "end": true,
+     "local": [
+      {
+       "t": "Doei!",
+       "en": "Bye!"
+      },
+      {
+       "t": "Dag!",
+       "en": "Bye!"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "nl1-r-engels",
+   "title": "Stay in Dutch",
+   "scenario": "basics",
+   "brief": "You need the station. The local may switch to English — politely keep it in Dutch.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "local": [
+      {
+       "t": "Goedemiddag, kan ik je helpen?",
+       "en": "Good afternoon, can I help you?"
+      },
+      {
+       "t": "Hoi! Zeg het maar.",
+       "en": "Hi! Go ahead."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "engels"
+       ],
+       "say": [
+        "Spreek je Engels?"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "station|waar|zoek"
+       ],
+       "say": [
+        "Waar is het station?",
+        "Ik ben op zoek naar het station."
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n2": {
+     "random": [
+      "n2a",
+      "n2b"
+     ]
+    },
+    "n2a": {
+     "local": [
+      {
+       "t": "Ja hoor. Zullen we maar Engels praten?",
+       "en": "Sure. Shall we just speak English?"
+      },
+      {
+       "t": "Ja, natuurlijk. Engels is ook goed, hoor.",
+       "en": "Yes, of course. English is fine too."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "nederlands|oefenen|beetje"
+       ],
+       "say": [
+        "Nee, dank je. Ik wil graag mijn Nederlands oefenen.",
+        "Ik spreek een beetje Nederlands."
+       ],
+       "next": "n2c"
+      }
+     ]
+    },
+    "n2b": {
+     "local": [
+      {
+       "t": "Een beetje. Maar je spreekt toch ook Nederlands?",
+       "en": "A little. But you speak Dutch too, don't you?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "beetje|ja|nederlands"
+       ],
+       "say": [
+        "Ja, een beetje."
+       ],
+       "next": "n2c"
+      }
+     ]
+    },
+    "n2c": {
+     "local": [
+      {
+       "t": "O, leuk! Wat wil je weten?",
+       "en": "Oh, nice! What do you want to know?"
+      },
+      {
+       "t": "Super! Zeg het maar.",
+       "en": "Great! Go ahead."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "station|waar|zoek"
+       ],
+       "say": [
+        "Waar is het station?"
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "local": [
+      {
+       "t": "Dat is hier vlakbij. Vijf minuten lopen.",
+       "en": "That's very close. Five minutes' walk."
+      },
+      {
+       "t": "Hier in de buurt. Tien minuten lopen, ongeveer.",
+       "en": "Near here. About ten minutes' walk."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "herhalen|nog een keer|langzamer|begrijp|snap|wat zei"
+       ],
+       "say": [
+        "Kun je dat herhalen?",
+        "Kun je wat langzamer praten?"
+       ],
+       "next": "n3r"
+      },
+      {
+       "keys": [
+        "dank|bedankt|top|prima|oke"
+       ],
+       "say": [
+        "Dank je wel!"
+       ],
+       "next": "end"
+      }
+     ]
+    },
+    "n3r": {
+     "rate": 0.8,
+     "local": [
+      {
+       "t": "Tuurlijk. Vijf... minuten... lopen.",
+       "en": "Sure. Five... minutes... on foot."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "dank|bedankt|top|oke|prima"
+       ],
+       "say": [
+        "Oké, dank je wel!"
+       ],
+       "next": "end"
+      }
+     ]
+    },
+    "end": {
+     "end": true,
+     "local": [
+      {
+       "t": "Graag gedaan. Doei!",
+       "en": "You're welcome. Bye!"
+      },
+      {
+       "t": "Geen probleem. Fijne dag!",
+       "en": "No problem. Have a nice day!"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "nl1-r-bakker",
+   "title": "At the bakery",
+   "scenario": "shop",
+   "brief": "Buy two bread rolls. Ask if they have coffee too, then pay.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "local": [
+      {
+       "t": "Goedemiddag! Wordt u al geholpen?",
+       "en": "Good afternoon! Are you being served?"
+      },
+      {
+       "t": "Hallo! Ben je al geholpen?",
+       "en": "Hello! Have you been helped yet?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "nee|nog niet"
+       ],
+       "say": [
+        "Nee, nog niet."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "broodje|broodjes|brood"
+       ],
+       "say": [
+        "Ik wil graag twee broodjes."
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n2": {
+     "local": [
+      {
+       "t": "Zegt u het maar.",
+       "en": "What can I get you?"
+      },
+      {
+       "t": "Wat mag het zijn?",
+       "en": "What'll it be?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "broodje|broodjes|brood|croissant"
+       ],
+       "say": [
+        "Ik wil graag twee broodjes.",
+        "Mag ik twee broodjes?"
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "local": [
+      {
+       "t": "Twee broodjes. Verder nog iets?",
+       "en": "Two rolls. Anything else?"
+      },
+      {
+       "t": "Prima. Anders nog iets?",
+       "en": "Fine. Anything else?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "koffie|thee"
+       ],
+       "say": [
+        "Heeft u ook koffie?"
+       ],
+       "next": "n3b"
+      },
+      {
+       "keys": [
+        "nee|dat was het"
+       ],
+       "say": [
+        "Nee, dat was het."
+       ],
+       "next": "n4"
+      }
+     ]
+    },
+    "n3b": {
+     "random": [
+      "n3c",
+      "n3d"
+     ]
+    },
+    "n3c": {
+     "local": [
+      {
+       "t": "Nee, sorry, koffie hebben we niet.",
+       "en": "No, sorry, we don't have coffee."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "oke|jammer|dan|nee|dat was het|prima|geen probleem"
+       ],
+       "say": [
+        "Oké, dan was dat het."
+       ],
+       "next": "n4"
+      }
+     ]
+    },
+    "n3d": {
+     "local": [
+      {
+       "t": "Ja hoor, een koffie. Komt eraan.",
+       "en": "Sure, a coffee. Coming up."
+      }
+     ],
+     "next": "n4"
+    },
+    "n4": {
+     "local": [
+      {
+       "t": "Dat wordt dan zes euro.",
+       "en": "That'll be six euros."
+      },
+      {
+       "t": "Dat is dan zeven euro, alstublieft.",
+       "en": "That's seven euros, please."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "pinnen|pin|kaart"
+       ],
+       "say": [
+        "Kan ik hier pinnen?"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "alstublieft|alsjeblieft|asjeblieft|astublieft"
+       ],
+       "say": [
+        "Alstublieft."
+       ],
+       "next": "end"
+      }
+     ]
+    },
+    "n5": {
+     "local": [
+      {
+       "t": "Ja hoor, dat kan.",
+       "en": "Sure, you can."
+      }
+     ],
+     "next": "end"
+    },
+    "end": {
+     "end": true,
+     "local": [
+      {
+       "t": "Dank u wel. Fijne dag nog!",
+       "en": "Thank you. Have a nice day!"
+      },
+      {
+       "t": "Bedankt, doei!",
+       "en": "Thanks, bye!"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "nl1-r-host",
+   "title": "Meeting your host",
+   "scenario": "talk",
+   "brief": "Your Airbnb host greets you. Say hello, answer 'how are you', and choose a drink.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "local": [
+      {
+       "t": "Hoi! Ik ben Sanne. Welkom!",
+       "en": "Hi! I'm Sanne. Welcome!"
+      },
+      {
+       "t": "Hallo! Welkom! Ik ben Sanne.",
+       "en": "Hello! Welcome! I'm Sanne."
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "hoi|hallo|dank|bedankt|ik ben|goedemiddag|goedenavond|goedemorgen"
+       ],
+       "say": [
+        "Hoi Sanne! Dank je wel.",
+        "Hallo! Ik ben Alex."
+       ],
+       "next": "n2"
+      }
+     ]
+    },
+    "n2": {
+     "local": [
+      {
+       "t": "Hoe gaat het?",
+       "en": "How are you?"
+      },
+      {
+       "t": "Hoe gaat het met je?",
+       "en": "How are you doing?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "goed|prima|top|lekker|super"
+       ],
+       "say": [
+        "Goed, dank je. En met jou?"
+       ],
+       "next": "n3"
+      }
+     ]
+    },
+    "n3": {
+     "random": [
+      "n3a",
+      "n3b"
+     ]
+    },
+    "n3a": {
+     "local": [
+      {
+       "t": "Ook goed, dank je! Spreek je Nederlands?",
+       "en": "Good too, thanks! Do you speak Dutch?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "beetje|ja|nee|nederlands"
+       ],
+       "say": [
+        "Een beetje.",
+        "Ik spreek een beetje Nederlands."
+       ],
+       "next": "n4"
+      }
+     ]
+    },
+    "n3b": {
+     "local": [
+      {
+       "t": "Prima! Wat leuk dat je er bent. Spreek je Nederlands?",
+       "en": "Great! So nice that you're here. Do you speak Dutch?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "beetje|ja|nee|nederlands"
+       ],
+       "say": [
+        "Een beetje.",
+        "Ja, een beetje. Kun je wat langzamer praten?"
+       ],
+       "next": "n4"
+      }
+     ]
+    },
+    "n4": {
+     "local": [
+      {
+       "t": "Goed zo! Wil je koffie of thee?",
+       "en": "Well done! Would you like coffee or tea?"
+      },
+      {
+       "t": "Super. Koffie? Thee?",
+       "en": "Great. Coffee? Tea?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "koffie|thee|water"
+       ],
+       "say": [
+        "Thee, graag.",
+        "Een koffie, graag."
+       ],
+       "next": "end"
+      },
+      {
+       "keys": [
+        "langzamer|herhalen|nog een keer|wat zei"
+       ],
+       "say": [
+        "Kun je dat herhalen?"
+       ],
+       "next": "n4r"
+      }
+     ]
+    },
+    "n4r": {
+     "rate": 0.8,
+     "local": [
+      {
+       "t": "Wil je... koffie... of thee?",
+       "en": "Do you want... coffee... or tea?"
+      }
+     ],
+     "expect": [
+      {
+       "keys": [
+        "koffie|thee|water"
+       ],
+       "say": [
+        "Thee, graag."
+       ],
+       "next": "end"
+      }
+     ]
+    },
+    "end": {
+     "end": true,
+     "local": [
+      {
+       "t": "Lekker! Momentje.",
+       "en": "Lovely! One moment."
+      },
+      {
+       "t": "Komt eraan!",
+       "en": "Coming up!"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "translations": [
+  {
+   "en": "Good morning! A coffee, please.",
+   "nl": [
+    "Goedemorgen! Een koffie, graag.",
+    "Goedemorgen, een koffie alstublieft.",
+    "Goedemorgen, mag ik een koffie?"
+   ],
+   "keys": [
+    "goedemorgen",
+    "koffie"
+   ],
+   "items": [
+    "nl1-goedemorgen",
+    "nl1-koffie"
+   ]
+  },
+  {
+   "en": "Could I have a glass of water?",
+   "nl": [
+    "Mag ik een glas water?"
+   ],
+   "keys": [
+    "mag ik",
+    "water"
+   ],
+   "items": [
+    "nl1-magik",
+    "nl1-water"
+   ]
+  },
+  {
+   "en": "Do you speak English? (formal)",
+   "nl": [
+    "Spreekt u Engels?",
+    "Spreek je Engels?"
+   ],
+   "keys": [
+    "spreek|spreekt",
+    "engels"
+   ],
+   "items": [
+    "nl1-spreektuengels"
+   ]
+  },
+  {
+   "en": "I speak a little Dutch.",
+   "nl": [
+    "Ik spreek een beetje Nederlands."
+   ],
+   "keys": [
+    "beetje",
+    "nederlands"
+   ],
+   "items": [
+    "nl1-beetjenl"
+   ]
+  },
+  {
+   "en": "Could you speak a bit slower? (formal)",
+   "nl": [
+    "Kunt u wat langzamer praten?",
+    "Kunt u langzamer praten?",
+    "Kun je wat langzamer praten?"
+   ],
+   "keys": [
+    "langzamer"
+   ],
+   "items": [
+    "nl1-langzamer"
+   ]
+  },
+  {
+   "en": "Where is the toilet?",
+   "nl": [
+    "Waar is het toilet?",
+    "Waar is de wc?"
+   ],
+   "keys": [
+    "waar",
+    "toilet|wc"
+   ],
+   "items": [
+    "nl1-waaris",
+    "nl1-toilet"
+   ]
+  },
+  {
+   "en": "Is there a supermarket near here?",
+   "nl": [
+    "Is er een supermarkt in de buurt?",
+    "Is er hier een supermarkt in de buurt?"
+   ],
+   "keys": [
+    "is er",
+    "supermarkt",
+    "buurt|hier"
+   ],
+   "items": [
+    "nl1-iserbuurt"
+   ]
+  },
+  {
+   "en": "How much is this?",
+   "nl": [
+    "Hoeveel kost dit?",
+    "Wat kost dit?"
+   ],
+   "keys": [
+    "kost",
+    "dit"
+   ],
+   "items": [
+    "nl1-hoeveel",
+    "nl1-dit"
+   ]
+  },
+  {
+   "en": "I'd like two rolls.",
+   "nl": [
+    "Ik wil graag twee broodjes.",
+    "Mag ik twee broodjes?"
+   ],
+   "keys": [
+    "wil graag|mag ik",
+    "twee",
+    "broodje|broodjes"
+   ],
+   "items": [
+    "nl1-wilgraag",
+    "nl1-broodje",
+    "nl1-n2"
+   ]
+  },
+  {
+   "en": "Can I pay by card here?",
+   "nl": [
+    "Kan ik hier pinnen?"
+   ],
+   "keys": [
+    "kan ik",
+    "pinnen"
+   ],
+   "items": [
+    "nl1-kanikhier"
+   ]
+  },
+  {
+   "en": "No, that's all.",
+   "nl": [
+    "Nee, dat was het.",
+    "Nee, dank je.",
+    "Nee, dank u."
+   ],
+   "keys": [
+    "nee",
+    "dat was het|dank"
+   ],
+   "items": [
+    "nl1-datwashet"
+   ]
+  },
+  {
+   "en": "Thanks, you too! (formal)",
+   "nl": [
+    "Dank u, u ook!",
+    "Dank u wel, u ook!",
+    "Dank je, jij ook!"
+   ],
+   "keys": [
+    "dank|bedankt",
+    "ook"
+   ],
+   "items": [
+    "nl1-jijook"
+   ]
+  },
+  {
+   "en": "I don't understand.",
+   "nl": [
+    "Ik begrijp het niet.",
+    "Ik snap het niet."
+   ],
+   "keys": [
+    "begrijp|snap",
+    "niet"
+   ],
+   "items": [
+    "nl1-begrijp"
+   ]
+  },
+  {
+   "en": "Could you repeat that? (informal)",
+   "nl": [
+    "Kun je dat herhalen?",
+    "Kunt u dat herhalen?"
+   ],
+   "keys": [
+    "herhalen"
+   ],
+   "items": [
+    "nl1-herhalen"
+   ]
+  },
+  {
+   "en": "I'm looking for the station.",
+   "nl": [
+    "Ik ben op zoek naar het station.",
+    "Ik zoek het station."
+   ],
+   "keys": [
+    "zoek",
+    "station"
+   ],
+   "items": [
+    "nl1-opzoek"
+   ]
+  },
+  {
+   "en": "Do you have wifi? (formal)",
+   "nl": [
+    "Heeft u wifi?",
+    "Heb je wifi?",
+    "Hebben jullie wifi?"
+   ],
+   "keys": [
+    "heeft|heb|hebben",
+    "wifi"
+   ],
+   "items": [
+    "nl1-heeftu"
+   ]
+  },
+  {
+   "en": "How are you?",
+   "nl": [
+    "Hoe gaat het?",
+    "Hoe gaat het met u?",
+    "Hoe gaat het met je?"
+   ],
+   "keys": [
+    "hoe gaat het"
+   ],
+   "items": [
+    "nl1-hoegaathet"
+   ]
+  },
+  {
+   "en": "You're welcome.",
+   "nl": [
+    "Graag gedaan.",
+    "Geen dank."
+   ],
+   "keys": [
+    "graag gedaan|geen dank"
+   ],
+   "items": [
+    "nl1-graaggedaan"
+   ]
+  },
+  {
+   "en": "I'd like to practise my Dutch.",
+   "nl": [
+    "Ik wil graag mijn Nederlands oefenen."
+   ],
+   "keys": [
+    "oefenen",
+    "nederlands"
+   ],
+   "items": [
+    "nl1-oefenen"
+   ]
+  },
+  {
+   "en": "That'll be twelve euros.",
+   "nl": [
+    "Dat is dan twaalf euro.",
+    "Dat wordt dan twaalf euro."
+   ],
+   "keys": [
+    "twaalf",
+    "euro"
+   ],
+   "items": [
+    "nl1-n12",
+    "nl1-euro"
+   ]
+  },
+  {
+   "en": "Sorry, can I just get past?",
+   "nl": [
+    "Sorry, mag ik even langs?",
+    "Pardon, mag ik even langs?"
+   ],
+   "keys": [
+    "mag ik",
+    "langs"
+   ],
+   "items": [
+    "nl1-sorry",
+    "nl1-even"
+   ],
+   "hint": "langs = past/along"
+  },
+  {
+   "en": "No, not yet.",
+   "nl": [
+    "Nee, nog niet."
+   ],
+   "keys": [
+    "nog niet"
+   ],
+   "items": [
+    "nl1-nognniet"
+   ]
+  },
+  {
+   "en": "Of course! No problem.",
+   "nl": [
+    "Natuurlijk! Geen probleem."
+   ],
+   "keys": [
+    "natuurlijk|tuurlijk",
+    "geen probleem"
+   ],
+   "items": [
+    "nl1-natuurlijk",
+    "nl1-geenprobleem"
+   ]
+  },
+  {
+   "en": "Coffee or tea?",
+   "nl": [
+    "Koffie of thee?"
+   ],
+   "keys": [
+    "koffie",
+    "of",
+    "thee"
+   ],
+   "items": [
+    "nl1-of",
+    "nl1-koffie",
+    "nl1-thee"
+   ]
+  },
+  {
+   "en": "Good afternoon, can I ask something?",
+   "nl": [
+    "Goedemiddag, mag ik iets vragen?"
+   ],
+   "keys": [
+    "goedemiddag",
+    "vragen"
+   ],
+   "items": [
+    "nl1-goedemiddag",
+    "nl1-vraag"
+   ]
+  },
+  {
+   "en": "Ten minutes.",
+   "nl": [
+    "Tien minuten."
+   ],
+   "keys": [
+    "tien",
+    "minuten|minuut"
+   ],
+   "items": [
+    "nl1-n10"
+   ]
+  },
+  {
+   "en": "The coffee is nice!",
+   "nl": [
+    "De koffie is lekker!"
+   ],
+   "keys": [
+    "koffie",
+    "lekker"
+   ],
+   "items": [
+    "nl1-lekker",
+    "nl1-koffie"
+   ]
+  }
+ ]
+}

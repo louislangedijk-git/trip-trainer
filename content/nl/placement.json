@@ -1,0 +1,89 @@
+{
+  "note": "One band per template week. Listen = hear Dutch, pick the meaning (option 0 is correct; the app shuffles). Say = produce Dutch; accepted by similarity to nl[] or by keys.",
+  "bands": [
+    { "w": 1, "title": "Greetings, politeness, numbers 1–20", "qs": [
+      { "type": "listen", "t": "Fijne dag nog!", "opts": ["Have a nice day!", "See you tomorrow!", "Good morning!", "Enjoy your meal!"], "a": 0 },
+      { "type": "say", "en": "Thank you very much.", "nl": ["Dank je wel.", "Dank u wel."], "keys": ["dank"] },
+      { "type": "listen", "t": "Zegt u het maar.", "opts": ["What can I get you?", "Please sit down.", "Say that again.", "That's all."], "a": 0 },
+      { "type": "say", "en": "Do you speak English?", "nl": ["Spreekt u Engels?", "Spreek je Engels?"], "keys": ["spreek|spreekt", "engels"] },
+      { "type": "listen", "t": "Dat is dan twaalf euro.", "opts": ["That'll be €12", "That'll be €20", "That'll be €2", "That'll be €11"], "a": 0 }
+    ] },
+    { "w": 2, "title": "Cafés & restaurants", "qs": [
+      { "type": "listen", "t": "Anders nog iets?", "opts": ["Anything else?", "Is that different?", "Another one?", "Something to eat?"], "a": 0 },
+      { "type": "say", "en": "Could I have the bill, please?", "nl": ["Mag ik de rekening, alstublieft?", "Mag ik afrekenen?", "De rekening, alstublieft."], "keys": ["rekening|afrekenen"] },
+      { "type": "listen", "t": "Heeft u gereserveerd?", "opts": ["Do you have a reservation?", "Have you ordered?", "Have you paid?", "Are you ready?"], "a": 0 },
+      { "type": "say", "en": "We'd like a table for two.", "nl": ["We willen graag een tafel voor twee.", "Een tafel voor twee, graag."], "keys": ["tafel", "twee"] },
+      { "type": "listen", "t": "Wilt u nog iets drinken?", "opts": ["Would you like anything else to drink?", "Do you want to pay?", "Is the food good?", "Do you want water?"], "a": 0 }
+    ] },
+    { "w": 3, "title": "Shops, prices, paying", "qs": [
+      { "type": "listen", "t": "Pinnen of contant?", "opts": ["Card or cash?", "Bag or no bag?", "Here or to go?", "Receipt or not?"], "a": 0 },
+      { "type": "say", "en": "How much is this?", "nl": ["Hoeveel kost dit?", "Wat kost dit?"], "keys": ["kost", "dit"] },
+      { "type": "listen", "t": "Wilt u het bonnetje?", "opts": ["Do you want the receipt?", "Do you want a bag?", "Do you want it wrapped?", "Do you have a loyalty card?"], "a": 0 },
+      { "type": "say", "en": "Do you have this in a bigger size?", "nl": ["Heeft u dit in een grotere maat?", "Heb je dit ook in een grotere maat?"], "keys": ["groter|grotere", "maat"] },
+      { "type": "listen", "t": "Dat is vijfenveertig euro.", "opts": ["€45", "€54", "€40", "€15"], "a": 0 }
+    ] },
+    { "w": 4, "title": "Transport & directions", "qs": [
+      { "type": "listen", "t": "Rechtdoor en dan de tweede links.", "opts": ["Straight on, then the second left", "Turn right, then straight on", "Second right, then left", "Go back and turn left"], "a": 0 },
+      { "type": "say", "en": "A return ticket to Utrecht, please.", "nl": ["Een retourtje Utrecht, alstublieft.", "Een retour naar Utrecht, graag."], "keys": ["retour|retourtje", "utrecht"] },
+      { "type": "listen", "t": "Deze trein stopt niet in Gouda.", "opts": ["This train doesn't stop in Gouda", "This train goes to Gouda", "Change trains in Gouda", "The train to Gouda is late"], "a": 0 },
+      { "type": "say", "en": "Which platform does the train leave from?", "nl": ["Van welk spoor vertrekt de trein?", "Welk spoor?"], "keys": ["spoor|perron"] },
+      { "type": "listen", "t": "U moet overstappen in Amsterdam.", "opts": ["You have to change trains in Amsterdam", "You must get off in Amsterdam", "You arrive in Amsterdam", "Buy a ticket in Amsterdam"], "a": 0 }
+    ] },
+    { "w": 5, "title": "Hotels & problems", "qs": [
+      { "type": "listen", "t": "Op welke naam staat de reservering?", "opts": ["What name is the booking under?", "When did you book?", "How many nights?", "Do you have ID?"], "a": 0 },
+      { "type": "say", "en": "The shower doesn't work.", "nl": ["De douche doet het niet.", "De douche werkt niet."], "keys": ["douche", "niet"] },
+      { "type": "listen", "t": "Het ontbijt is van zeven tot tien.", "opts": ["Breakfast is from 7 to 10", "Breakfast is from 7 to 11", "Breakfast costs €10", "Dinner is at 7"], "a": 0 },
+      { "type": "say", "en": "Can I leave my suitcase here?", "nl": ["Kan ik mijn koffer hier laten?", "Mag ik mijn koffer hier achterlaten?"], "keys": ["koffer"] },
+      { "type": "listen", "t": "Kunt u even uw paspoort laten zien?", "opts": ["Could you show me your passport?", "Do you have a passport photo?", "Can I keep your passport?", "Did you lose your passport?"], "a": 0 }
+    ] },
+    { "w": 6, "title": "Small talk", "qs": [
+      { "type": "listen", "t": "Waar kom je vandaan?", "opts": ["Where are you from?", "Where are you going?", "When did you arrive?", "Where do you live now?"], "a": 0 },
+      { "type": "say", "en": "I'm from England.", "nl": ["Ik kom uit Engeland."], "keys": ["kom uit", "engeland"] },
+      { "type": "listen", "t": "Wat doe je voor werk?", "opts": ["What do you do for work?", "Are you working today?", "Where do you work?", "Do you like your work?"], "a": 0 },
+      { "type": "say", "en": "We're here for a week.", "nl": ["We zijn hier voor een week.", "We zijn hier een week."], "keys": ["week"] },
+      { "type": "listen", "t": "Ben je hier op vakantie?", "opts": ["Are you here on holiday?", "Are you here for work?", "Is this your first time?", "Do you like it here?"], "a": 0 }
+    ] },
+    { "w": 7, "title": "Past tense", "qs": [
+      { "type": "listen", "t": "Gisteren zijn we naar het strand geweest.", "opts": ["Yesterday we went to the beach", "Tomorrow we're going to the beach", "We were at the beach all week", "We want to go to the beach"], "a": 0 },
+      { "type": "say", "en": "We ate really well yesterday.", "nl": ["We hebben gisteren heel lekker gegeten.", "Gisteren hebben we heel goed gegeten."], "keys": ["gegeten"] },
+      { "type": "listen", "t": "Heb je het museum al gezien?", "opts": ["Have you seen the museum yet?", "Are you going to see the museum?", "Is the museum open?", "Did you like the museum?"], "a": 0 },
+      { "type": "say", "en": "I've lost my phone.", "nl": ["Ik ben mijn telefoon kwijt.", "Ik heb mijn telefoon verloren."], "keys": ["telefoon", "kwijt|verloren"] },
+      { "type": "listen", "t": "We hebben de trein gemist.", "opts": ["We missed the train", "We took the train", "We found the train", "We'll take the next train"], "a": 0 }
+    ] },
+    { "w": 8, "title": "Mixed situations", "qs": [
+      { "type": "listen", "t": "Zitten jullie binnen of buiten?", "opts": ["Are you sitting inside or outside?", "Is it for here or to take away?", "Are you together or separate?", "Are you staying in or going out?"], "a": 0 },
+      { "type": "say", "en": "Could we pay separately?", "nl": ["Kunnen we apart betalen?", "Mogen we apart betalen?"], "keys": ["apart|los|gescheiden", "betalen"] },
+      { "type": "listen", "t": "Die is helaas uitverkocht.", "opts": ["Unfortunately that's sold out", "That one's on sale", "That's out of order", "That one is free"], "a": 0 },
+      { "type": "say", "en": "Is it far to walk?", "nl": ["Is het ver lopen?", "Is het ver om te lopen?"], "keys": ["ver", "lopen"] },
+      { "type": "listen", "t": "Neem maar plaats waar u wilt.", "opts": ["Sit wherever you like", "Take whatever you want", "You can order now", "Please wait to be seated"], "a": 0 }
+    ] },
+    { "w": 9, "title": "Plans & time", "qs": [
+      { "type": "listen", "t": "Morgen gaan we naar Utrecht.", "opts": ["Tomorrow we're going to Utrecht", "We went to Utrecht yesterday", "We're in Utrecht this morning", "We'd like to go to Utrecht"], "a": 0 },
+      { "type": "say", "en": "What time does the museum open?", "nl": ["Hoe laat gaat het museum open?"], "keys": ["hoe laat", "open"] },
+      { "type": "listen", "t": "De winkel gaat om half zes dicht.", "opts": ["The shop closes at 5:30", "The shop closes at 6:30", "The shop closes at 5:00", "The shop is open until 6:30"], "a": 0 },
+      { "type": "say", "en": "We're going to eat at seven.", "nl": ["We gaan om zeven uur eten.", "We gaan om zeven eten."], "keys": ["gaan", "zeven", "eten"] },
+      { "type": "listen", "t": "Zaterdag zijn we gesloten.", "opts": ["We're closed on Saturday", "We're open on Saturday", "Saturday is busy", "We're closed on Sunday"], "a": 0 }
+    ] },
+    { "w": 10, "title": "Pharmacy & complaints", "qs": [
+      { "type": "listen", "t": "Heeft u hier al eerder last van gehad?", "opts": ["Have you had this problem before?", "Do you have any allergies?", "How long have you had it?", "Is it getting worse?"], "a": 0 },
+      { "type": "say", "en": "Do you have something for a headache?", "nl": ["Heeft u iets tegen hoofdpijn?", "Heb je iets tegen hoofdpijn?"], "keys": ["hoofdpijn"] },
+      { "type": "listen", "t": "Twee keer per dag, na het eten.", "opts": ["Twice a day, after meals", "Two tablets before eating", "Once a day with food", "Every two hours"], "a": 0 },
+      { "type": "say", "en": "Sorry, this isn't what I ordered.", "nl": ["Sorry, dit heb ik niet besteld.", "Dit is niet wat ik besteld heb."], "keys": ["besteld", "niet"] },
+      { "type": "listen", "t": "Ik kijk even wat ik voor u kan doen.", "opts": ["I'll see what I can do for you", "I'll be with you in a minute", "Let me check the price", "There's nothing I can do"], "a": 0 }
+    ] },
+    { "w": 11, "title": "Native-speed listening", "qs": [
+      { "type": "listen", "t": "Nou, dat weet ik eigenlijk niet zo goed.", "opts": ["Well, I don't really know", "Now I know it well", "I know it quite well, actually", "Well, I don't want that"], "a": 0 },
+      { "type": "say", "en": "Ah, I get it!", "nl": ["Ah, ik snap het!", "O, ik begrijp het!"], "keys": ["snap|begrijp"] },
+      { "type": "listen", "t": "Ja, nee, dat gaat helaas niet lukken.", "opts": ["Yeah, no — sadly that won't work", "Yes, that will work", "Yes and no, it depends", "No, but it might work later"], "a": 0 },
+      { "type": "say", "en": "Oh well, never mind.", "nl": ["Ach, laat maar.", "Nou ja, laat maar."], "keys": ["laat maar"] },
+      { "type": "listen", "t": "Even kijken, hoor… volgens mij is die daar.", "opts": ["Let me see… I think it's over there", "Look over there, it's that one", "It's definitely over there", "I'll look for it later"], "a": 0 }
+    ] },
+    { "w": 12, "title": "Full conversations", "qs": [
+      { "type": "listen", "t": "Als u even hier tekent, dan bent u klaar.", "opts": ["If you just sign here, you're done", "Please wait here until you're called", "Draw a line here when you're ready", "If you're ready, you can go"], "a": 0 },
+      { "type": "say", "en": "Could you recommend something?", "nl": ["Kunt u iets aanraden?", "Wat raad je aan?", "Heeft u een tip?"], "keys": ["aanraden|raad|raden|tip"] },
+      { "type": "listen", "t": "Daar moet je eigenlijk even voor reserveren.", "opts": ["You actually need to book for that", "You don't need to book", "It's always full there", "You can just walk in"], "a": 0 },
+      { "type": "say", "en": "We had a great time, thanks for everything!", "nl": ["We hebben het heel leuk gehad, bedankt voor alles!"], "keys": ["gehad", "alles"] },
+      { "type": "listen", "t": "Is het gelukt met de kaartjes?", "opts": ["Did you manage to get the tickets?", "Did you buy the tickets yesterday?", "Are the tickets lucky?", "Do you want tickets?"], "a": 0 }
+    ] }
+  ]
+}
